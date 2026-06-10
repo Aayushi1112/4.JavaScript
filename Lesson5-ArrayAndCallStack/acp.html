@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Objects and Arrays</title>
+</head>
+
+<body>
+
+    <h2>JavaScript Objects Data Structure and Array</h2>
+
+    <script>
+        // Creating an Object
+        var student = {
+            name: "Riya",
+            age: 12,
+            grade: 7,
+            hobbies: "Drawing",
+            fav_sport: "Cricket"
+        };
+
+        // Creating an Array
+        var colors = ["White", "Black", "Red", "Green", "Blue"];
+
+        // Display Object Information
+        document.write("<h3>Student Information</h3>");
+        document.write("Student Name: " + student.name + "<br>");
+        document.write("Student Age: " + student.age + "<br>");
+        document.write("Student Grade: " + student.grade + "<br>");
+        document.write("Student Hobby: " + student.hobbies + "<br>");
+        document.write("Favorite Sport: " + student.fav_sport + "<br><br>");
+
+        // Display Array Information
+        document.write("<h3>Colors Array</h3>");
+        document.write("All Colors: " + colors.join(", ") + "<br>");
+
+        // Access Array by Index
+        document.write("First Color: " + colors[0] + "<br>");
+        document.write("Favorite Color: " + colors[3] + "<br><br>");
+
+        // Before Pop
+        document.write("Before Pop(): " + colors.join(" ^ ") + "<br>");
+
+        // Remove Last Color
+        colors.pop();
+
+        // After Pop
+        document.write("After Pop(): " + colors.join(" * ") + "<br>");
+    </script>
+
+</body>
+
+</html>

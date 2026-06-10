@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Zoo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: aliceblue;
+            text-align: center;
+            padding: 30px;
+        }
+
+        h1 {
+            color: #ff5a43;
+        }
+
+        #zoo {
+            border: 2px solid #ff5a43;
+            width: 300px;
+            margin: 16px auto;
+            padding: 12px;
+            border-radius: 10px;
+            background: white;
+        }
+
+        .zone {
+            border: 1px solid #ff5a43;
+            margin: 6px 0;
+            padding: 8px 12px;
+            border-radius: 6px;
+            text-align: left;
+        }
+
+        button {
+            background: #ff5a43;
+            color: white;
+            padding: 10px 24px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Zoo</h1>
+    <p>Use JavaScript and the DOM to add animals to each cage!</p>
+
+    <!--
+    DOM Tree: zoo is the parent element node.
+    Zone divs are child element nodes. Animal names inside each span are text nodes.
+  -->
+    <div id="zoo">
+        <div class="zone">Zone 1: <span id="zone1"></span></div>
+        <div class="zone">Zone 2: <span id="zone2"></span></div>
+        <div class="zone">Zone 3: <span id="zone3"></span></div>
+        <div class="zone">Total Animals: <span id="total"></span></div>
+    </div>
+
+    <br>
+
+    <button onclick="openZoo()">Open the Zoo!</button>
+
+    <p id="zoo-status"></p>
+
+    <sript>
+        <!--
+        1) Add JavaScript using the `<script>` tag.
+           a) Create the `openZoo()` function.
+           b) Use `document.getElementById()` to access each zone.
+        Example:
+        document.getElementById("zone1").innerHTML = "Lion";
+
+        -----------------------
+        2) Add animals to the zoo.
+           a) Add "Lion" to Zone 1.
+           b) Add "Elephant" to Zone 2.
+           c) Add "Penguin" to Zone 3.
+           d) Show the total number of animals.
+        
+        3) Update the zoo design and status.
+           a) Change the zoo background colour.
+           b) Use `document.title` to get the page title.
+           c) Show a message that the zoo is now open.
+        
+        4) Close the `<script>`, `<body>`, and `<html>` tags to complete the webpage.
+        -->
+    </sript>
+
+</body>
+
+</html>
